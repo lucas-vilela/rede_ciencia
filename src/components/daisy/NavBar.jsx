@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Navbar({ children }) {
     return (
-        <div className="navbar bg-bg-primary-foreground shadow-sm">
+        <div className="navbar bg-primary-foreground shadow-sm">
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -13,8 +13,8 @@ export default function Navbar({ children }) {
                     <ul
                         tabIndex="-1"
                         className="menu menu-sm dropdown-content bg-primary-foreground rounded-box z-1 mt-3 w-52 p-2 shadow">
-                        <li><Link href={'/equipe'}>Equipe</Link></li>
-                        <li><Link href={'/contato'}>Contato</Link></li>
+                        <li><Link className="text-base!" href={'/equipe'}>Equipe</Link></li>
+                        <li><Link className="text-base!" href={'/contato'}>Contato</Link></li>
                     </ul>
                 </div>
                 <Link href='/'>
@@ -26,7 +26,7 @@ export default function Navbar({ children }) {
                 </Link>
             </div>
             <div className="navbar-center hidden lg:flex">
-                <ul className="menu menu-horizontal px-1">
+                <ul className="menu menu-horizontal px-1 text-lg!">
                     <li><Link href={'/equipe'}>Equipe</Link></li>
                     <li><Link href={'/contato'}>Contato</Link></li>
                 </ul>
@@ -36,7 +36,7 @@ export default function Navbar({ children }) {
                     <Image
                         src='/logolabeq.png'
                         width={80}
-                        height={100}
+                        height={50}
                         alt="logotipo" />
                 </Link>
             </div>
