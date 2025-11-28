@@ -1,3 +1,4 @@
+import { Send, UsersRound } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -13,8 +14,8 @@ export default function Navbar({ children }) {
                     <ul
                         tabIndex="-1"
                         className="menu menu-sm dropdown-content bg-primary-foreground rounded-box z-1 mt-3 w-52 p-2 shadow">
-                        <li><Link className="text-base!" href={'/equipe'}>Equipe</Link></li>
-                        <li><Link className="text-base!" href={'/contato'}>Contato</Link></li>
+                        <li><Link className="text-base!" href={'/equipe'}><UsersRound size={14}/> Equipe</Link></li>
+                        <li><Link className="text-base!" href={'/contato'}><Send size={14}/> Contato</Link></li>
                     </ul>
                 </div>
                 <Link href='/'>
@@ -26,9 +27,9 @@ export default function Navbar({ children }) {
                 </Link>
             </div>
             <div className="navbar-center hidden lg:flex">
-                <ul className="menu menu-horizontal px-1 text-lg!">
-                    <li><Link href={'/equipe'}>Equipe</Link></li>
-                    <li><Link href={'/contato'}>Contato</Link></li>
+                <ul className="menu menu-horizontal px-1 text-base">
+                    <li><Link href={'/equipe'}><UsersRound size={14}/> Equipe</Link></li>
+                    <li><Link href={'/contato'}><Send size={14}/> Contato</Link></li>
                 </ul>
             </div>
             <div className="navbar-end">
