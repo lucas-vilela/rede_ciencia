@@ -5,22 +5,22 @@ import Link from "next/link";
 
 export default function Footer({ children }) {
     return (
-        <footer className="footer gap-2 sm:gap-4 sm:footer-horizontal bg-primary-foreground text-primary p-10">
-            <aside className="flex sm:flex-col">
+        <footer className="flex  gap-4  bg-primary-foreground  p-4 sm:p-10">
+            <aside className="flex sm:w-1/2 gap-2 text-sm sm:text-base text-muted-foreground items-center">
                 <Link href='/'>
                     <Image
                         src='/logolabeq.png'
-                        width={80}
+                        width={50}
                         height={100}
                         alt="logotipo" />
                 </Link>
                 <p>
                     Laboratório de ensino de Química.
                     <br />
-                    Frase de efeito sobre o laboratório de química da UFPEL
+                    Frase de efeito
                 </p>
             </aside>
-            <nav>
+            <nav className="flex flex-col items-start sm:w-1/2">
                 <h6 className="footer-title">Social</h6>
                 <div className="grid grid-flow-col gap-4">
 

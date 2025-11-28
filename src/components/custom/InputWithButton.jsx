@@ -10,7 +10,7 @@ export function InputWithButton({ props }) {
           {props.buttonLabel}
         </Button>
       </div>
-      <span className="text-muted-foreground text-sm">Esse software irá mapear e visualizar as redes de colaboração de pesquisadores de maneira interativa.</span>
+      <span className="text-muted-foreground text-sm p-1">Esse software irá mapear e visualizar as redes de colaboração de pesquisadores de maneira interativa.</span>
     </div>
   )
 }

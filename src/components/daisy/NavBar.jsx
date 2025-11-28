@@ -35,7 +35,7 @@ export default function Navbar({ children }) {
                 <Link href='/'>
                     <Image
                         src='/logolabeq.png'
-                        width={80}
+                        width={40}
                         height={50}
                         alt="logotipo" />
                 </Link>
